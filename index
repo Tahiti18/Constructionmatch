@@ -11,22 +11,22 @@
   <link rel="dns-prefetch" href="https://beta.leadconnectorhq.com">
   
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Connect with high-paying roofing jobs or hire skilled, pre-vetted roofing professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
-  <meta name="keywords" content="roofing jobs California, roofing contractors, skilled roofing talent, California construction jobs, bilingual roofing jobs, pre-vetted roofers, roofing employment, California workforce">
+  <meta name="description" content="Connect with high-paying construction jobs or hire skilled, pre-vetted construction professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
+  <meta name="keywords" content="construction jobs California, contractors, skilled construction talent, California construction jobs, bilingual construction jobs, pre-vetted skilled labour, construction employment, California workforce">
   <meta name="author" content="Construction Match">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Construction Match | Roofing Jobs & Talent in California">
-  <meta property="og:description" content="Connect with high-paying roofing jobs or hire skilled, pre-vetted roofing professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
+  <meta property="og:title" content="Construction Match | construction Jobs & Talent in California">
+  <meta property="og:description" content="Connect with high-paying construction jobs or hire skilled, pre-vetted skilled professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
   <meta property="og:image" content="images/roofing-hero-background.jpg">
   <meta property="og:url" content="https://constructionmatch.org">
   <meta property="og:site_name" content="Construction Match">
   
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Construction Match | Roofing Jobs & Talent in California">
-  <meta property="twitter:description" content="Connect with high-paying roofing jobs or hire skilled, pre-vetted roofing professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
+  <meta property="twitter:title" content="Construction Match | construction Jobs & Talent in California">
+  <meta property="twitter:description" content="Connect with high-paying construction jobs or hire skilled, pre-vetted construction professionals in California. Bilingual intake, fast matching, and mobile-friendly.">
   <meta property="twitter:image" content="images/roofing-hero-background.jpg">
   
   <!-- Google Tag Manager Placeholder -->
@@ -41,9 +41,9 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Construction Match",
-    "description": "California's premier roofing talent and job matching platform connecting skilled workers with contractors",
+    "description": "California's premier construction talent and job matching platform connecting skilled workers with contractors",
     "url": "https://constructionmatch.org",
-    "telephone": "+1-555-ROOFING",
+    "telephone": "+1-555-3215643",
     "email": "info@constructionmatch.org",
     "address": {
       "@type": "PostalAddress",
@@ -63,22 +63,22 @@
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Roofing Services",
+      "name": "construction Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Roofing Job Placement",
-            "description": "High-paying roofing job opportunities for skilled workers"
+            "name": "construction Job Placement",
+            "description": "High-paying construction job opportunities for skilled workers"
           }
         },
         {
           "@type": "Offer", 
           "itemOffered": {
             "@type": "Service",
-            "name": "Roofing Talent Recruitment",
-            "description": "Pre-vetted roofing professionals for contractors"
+            "name": "construction Talent Recruitment",
+            "description": "Pre-vetted construction professionals for contractors"
           }
         }
       ]
@@ -683,7 +683,7 @@
       <h3 class="audience-title lang-en">For Candidates</h3>
       <h3 class="audience-title lang-es" style="display:none;">Para Candidatos</h3>
       <p class="audience-desc lang-en">
-        Get matched with high-paying roofing jobs in California. No visa required—local talent only.
+        Get matched with high-paying construction jobs in California. No visa required—local talent only.
       </p>
       <p class="audience-desc lang-es" style="display:none;">
         Obtén trabajos de techado bien pagados en California. Sin visa requerida—solo talento local.
@@ -711,7 +711,7 @@
       <h3 class="audience-title lang-en">For Contractors</h3>
       <h3 class="audience-title lang-es" style="display:none;">Para Contratistas</h3>
       <p class="audience-desc lang-en">
-        Access instantly to local pre-vetted roofing talent ready to work.
+        Access instantly to local pre-vetted construction talent ready to work.
       </p>
       <p class="audience-desc lang-es" style="display:none;">
         Accede instantáneamente a talento de techado local pre-verificado y listo para trabajar.
@@ -1310,7 +1310,7 @@
               <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#FBB040"/>
             </svg>
           </div>
-          <strong>2024:</strong> Roofing/Apprenticeships, Pilot Programs, Grant Delivery
+          <strong>2024:</strong> construction/Apprenticeships, Pilot Programs, Grant Delivery
         </li>
         <li class="lang-es" style="display:none;">
           <div class="gs-icon">
@@ -1895,7 +1895,7 @@
               <circle cx="12" cy="12" r="2" fill="#1a365d"/>
             </svg>
           </span>
-          Is this service only for roofing, or are other trades included?
+          Is this service only for a specific niche,or are other trades included?
         </button>
         <button class="faq-question lang-es" style="display:none;" aria-expanded="false">
           <span class="faq-icon">
@@ -1908,7 +1908,7 @@
           ¿Este servicio es solo para techado, o se incluyen otros oficios?
         </button>
         <div class="faq-answer">
-          <p class="lang-en">Currently we focus on roofing, but we're expanding to other construction trades soon.</p>
+          <p class="lang-en">Currently we cover the vast majority of construction trades.</p>
           <p class="lang-es" style="display:none;">Actualmente nos enfocamos en techado, pero pronto nos expandiremos a otros oficios de construcción.</p>
         </div>
       </div>
@@ -2194,7 +2194,7 @@
         </div>
         <h3 class="onboarding-card-title lang-en">I'm Looking for Work</h3>
         <h3 class="onboarding-card-title lang-es" style="display:none;">Busco Trabajo</h3>
-        <p class="onboarding-card-desc lang-en">Find high-paying roofing jobs with benefits, training, and career growth opportunities.</p>
+        <p class="onboarding-card-desc lang-en">Find high-paying construction jobs with benefits, training, and career growth opportunities.</p>
         <p class="onboarding-card-desc lang-es" style="display:none;">Encuentra trabajos de techado bien pagados con beneficios, capacitación y oportunidades de crecimiento profesional.</p>
         <a href="#worker-form" class="onboarding-btn lang-en">Apply Now</a>
         <a href="#worker-form" class="onboarding-btn lang-es" style="display:none;">Aplicar Ahora</a>
@@ -2209,7 +2209,7 @@
         </div>
         <h3 class="onboarding-card-title lang-en">I Need Workers</h3>
         <h3 class="onboarding-card-title lang-es" style="display:none;">Necesito Trabajadores</h3>
-        <p class="onboarding-card-desc lang-en">Access pre-vetted, skilled roofing professionals ready to start immediately.</p>
+        <p class="onboarding-card-desc lang-en">Access pre-vetted, skilled construction professionals ready to start immediately.</p>
         <p class="onboarding-card-desc lang-es" style="display:none;">Accede a profesionales de techado pre-verificados y calificados listos para comenzar inmediatamente.</p>
         <a href="#contractor-form" class="onboarding-btn lang-en">Hire Now</a>
         <a href="#contractor-form" class="onboarding-btn lang-es" style="display:none;">Contratar Ahora</a>
@@ -2298,7 +2298,7 @@
     <div class="worker-form-card">
       <h2 class="worker-form-title lang-en">Ready to Get Started?</h2>
       <h2 class="worker-form-title lang-es" style="display:none;">¿Listo para Comenzar?</h2>
-      <p class="worker-form-subtitle lang-en">Tell us about yourself and we'll connect you with high-paying roofing opportunities in California.</p>
+      <p class="worker-form-subtitle lang-en">Tell us about yourself and we'll connect you with high-paying construction opportunities in California.</p>
       <p class="worker-form-subtitle lang-es" style="display:none;">Cuéntanos sobre ti y te conectaremos con oportunidades de techado bien pagadas en California.</p>
       
       <form class="worker-form" action="https://webhook.site/your-worker-webhook-id" method="POST">
@@ -2334,12 +2334,12 @@
           <div class="worker-form-checkboxes">
             <label class="worker-form-checkbox">
               <input type="checkbox" name="skills[]" value="residential">
-              <span class="worker-form-checkbox-text lang-en">Residential Roofing</span>
+              <span class="worker-form-checkbox-text lang-en">Residential construction</span>
               <span class="worker-form-checkbox-text lang-es" style="display:none;">Techado Residencial</span>
             </label>
             <label class="worker-form-checkbox">
               <input type="checkbox" name="skills[]" value="commercial">
-              <span class="worker-form-checkbox-text lang-en">Commercial Roofing</span>
+              <span class="worker-form-checkbox-text lang-en">Commercial construction</span>
               <span class="worker-form-checkbox-text lang-es" style="display:none;">Techado Comercial</span>
             </label>
             <label class="worker-form-checkbox">
@@ -2426,7 +2426,7 @@
     <div class="contractor-form-card">
       <h2 class="contractor-form-title lang-en">Tell Us What You Need</h2>
       <h2 class="contractor-form-title lang-es" style="display:none;">Dinos Qué Necesitas</h2>
-      <p class="contractor-form-subtitle lang-en">Get matched with pre-vetted roofing professionals ready to start immediately.</p>
+      <p class="contractor-form-subtitle lang-en">Get matched with pre-vetted construction professionals ready to start immediately.</p>
       <p class="contractor-form-subtitle lang-es" style="display:none;">Conéctate con profesionales de techado pre-verificados listos para comenzar inmediatamente.</p>
       
       <form class="contractor-form" action="https://webhook.site/your-contractor-webhook-id" method="POST">
@@ -2507,12 +2507,12 @@
           <div class="contractor-form-checkboxes">
             <label class="contractor-form-checkbox">
               <input type="checkbox" name="project_type[]" value="residential">
-              <span class="contractor-form-checkbox-text lang-en">Residential Roofing</span>
+              <span class="contractor-form-checkbox-text lang-en">Residential construction</span>
               <span class="contractor-form-checkbox-text lang-es" style="display:none;">Techado Residencial</span>
             </label>
             <label class="contractor-form-checkbox">
               <input type="checkbox" name="project_type[]" value="commercial">
-              <span class="contractor-form-checkbox-text lang-en">Commercial Roofing</span>
+              <span class="contractor-form-checkbox-text lang-en">Commercial construction</span>
               <span class="contractor-form-checkbox-text lang-es" style="display:none;">Techado Comercial</span>
             </label>
             <label class="contractor-form-checkbox">
